@@ -10,7 +10,7 @@ Machine Learning – trained a Logistic Regression model to predict if a product
 Visualization – generated price and category charts using Matplotlib and Seaborn  
 
 Tools and Libraries:
-Python, pands, numpy, scikit-learning, seaborn, matplotlib
+Python, pandas, numpy, scikit-learning, seaborn, matplotlib
 
 John Douglas 
 douglas8386@icloud.com
